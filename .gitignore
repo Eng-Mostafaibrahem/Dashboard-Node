@@ -1,0 +1,17 @@
+# node_modules folder
+node_modules/
+
+# build folder
+dist/
+build/
+
+# environment files
+.env
+.env.local
+
+# system files
+.DS_Store
+Thumbs.db
+
+# log files
+*.log
